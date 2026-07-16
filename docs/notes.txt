@@ -1,0 +1,64 @@
+
+1. RENDIMIENTO
+
+    @dataclass
+    class SysInfo:
+
+        cpu: CpuInfo = CpuInfo()
+
+    |>
+        Esto NO debe hacerse.
+   
+            ¿Por qué?
+          
+            └─ Porque CpuInfo() es un objeto ´mutable´.
+   
+        Todos los objetos SysInfo() compartirían exactamente el mismo CpuInfo.
+   
+            └─ Es un error muy común con dataclasses.
+
+                └─ Debe hacerse con default_factory.
+
+Por ejemplo:
+
+  |>
+
+    from dataclasses import dataclass
+    from dataclasses import field
+
+    @dataclass
+    class SysInfo:
+
+        cpu: CpuInfo = field(default_factory=CpuInfo)
+
+        gpu: GpuInfo = field(default_factory=GpuInfo)
+
+        ram: RamInfo = field(default_factory=RamInfo)
+
+        disk: DiskInfo = field(default_factory=DiskInfo)
+
+        net: NetInfo = field(default_factory=NetInfo)
+
+        battery: BatteryInfo = field(default_factory=BatteryInfo)
+
+        service: ServiceInfo = field(default_factory=ServiceInfo)
+
+        profile: ProfileInfo = field(default_factory=ProfileInfo)
+
+Esto evita muchísimos bugs.
+
+
+=====================================================================================
+
+2.
+
+
+
+
+
+
+
+
+
+
+

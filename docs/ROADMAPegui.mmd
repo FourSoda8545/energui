@@ -1,0 +1,223 @@
+
+
+
+
+# 🗺️ ROADMAP ENERGUI
+
+
+
+Estado del proyecto:    |    ``` v1.0.2 ```    |
+
+
+
+```
+main.py
+    │
+    ▼
+appCtl.py
+    │
+    ▼
+sysMgr.py
+    │
+    ├─────────────┐
+    ▼             ▼
+ SysInfo      DashView
+    ▲
+    │
+    ├───────────────┐
+    ▼               ▼
+ BaseMon       LogMgr
+    ▲
+    │
+ ┌──┴──────────────────────────────────────┐
+ ▼        ▼        ▼        ▼       ▼
+CpuMon  RamMon  DiskMon  NetMon  BatteryMon
+```
+
+---
+
+
+ 
+#    Objetivo
+
+Desarrollar una herramienta modular para monitoreo del sistema en Linux,
+con una arquitectura limpia, escalable y fácilmente extensible.
+
+---
+
+#  |·   ˙ ̣  · ˙ ̣ ·   ˙.  · | Fase 1 - Núcleo del proyecto
+
+
+## Aplicación
+
+- [x] Punto de entrada (`main.py`)
+- [x] Controlador principal (`appCtl.py`)
+- [x] Gestor del sistema (`sysMgr.py`)
+
+## Arquitectura
+
+- [x] Clase base para monitores (`BaseMon`)
+- [x] Modelo de información del sistema (`SysInfo`)
+- [x] Gestor de logs (`LogMgr`)
+- [x] Vista principal (`DashView`)
+
+---
+
+# Fase 2 - Monitores
+
+## CPU
+
+- [x] Uso
+- [x] Frecuencia
+- [ ] Temperatura
+- [ ] Carga por núcleo
+- [ ] Historial
+
+---
+
+## RAM
+
+- [x] Uso total
+- [x] Disponible
+- [ ] Swap
+- [ ] Caché
+- [ ] Buffers
+
+---
+
+## Disco
+
+- [x] Espacio usado
+- [x] Espacio libre
+- [ ] I/O
+- [ ] SMART
+- [ ] Temperatura
+
+---
+
+## Red
+
+- [x] Interfaces
+- [x] Tráfico RX/TX
+- [ ] Velocidad
+- [ ] Latencia
+- [ ] Conexiones activas
+
+---
+
+## Batería
+
+- [x] Porcentaje
+- [x] Estado
+- [ ] Tiempo restante
+- [ ] Ciclos
+- [ ] Salud
+
+---
+
+# Fase 3 - Dashboard
+
+## Interfaz
+
+- [ ] Actualización automática
+- [ ] Colores por estado
+- [ ] Barras de progreso
+- [ ] Indicadores de alerta
+- [ ] Tema oscuro
+
+---
+
+## Navegación
+
+- [ ] Panel principal
+- [ ] Vista detallada CPU
+- [ ] Vista detallada RAM
+- [ ] Vista detallada Disco
+- [ ] Vista detallada Red
+
+---
+
+# Fase 4 - Registro de eventos
+
+- [ ] Logs rotativos
+- [ ] Exportar TXT
+- [ ] Exportar JSON
+- [ ] Exportar CSV
+- [ ] Niveles INFO/WARNING/ERROR
+
+---
+
+# Fase 5 - Configuración
+
+- [ ] Archivo YAML
+- [ ] Archivo JSON
+- [ ] Variables de entorno
+- [ ] Configuración desde CLI
+
+---
+
+# Fase 6 - Alertas
+
+- [ ] CPU alta
+- [ ] RAM alta
+- [ ] Disco lleno
+- [ ] Batería baja
+- [ ] Desconexión de red
+
+---
+
+# Fase 7 - Estadísticas
+
+- [ ] Historial
+- [ ] Promedios
+- [ ] Máximos
+- [ ] Mínimos
+- [ ] Tendencias
+
+---
+
+# Fase 8 - Plugins
+
+- [ ] API para nuevos monitores
+- [ ] Descubrimiento automático
+- [ ] Registro dinámico
+
+---
+
+# Fase 9 - Testing
+
+- [ ] Unit Tests
+- [ ] Integration Tests
+- [ ] Cobertura >90%
+
+---
+
+# Fase 10 - Documentación
+
+- [ ] README
+- [ ] ROADMAP
+- [ ] CONTRIBUTING
+- [ ] CHANGELOG
+- [ ] LICENSE
+- [ ] API Docs
+
+---
+
+# Futuras ideas
+
+- Dashboard Web
+- Dashboard GTK
+- Dashboard Qt
+- Notificaciones móviles
+
+- Exportación Prometheus
+- Grafana
+- Servicio Systemd
+
+- Docker
+- API REST
+- Cliente remoto
+- Monitor remoto SSH
+
+- Integración de RAVEN (ollama)
+
